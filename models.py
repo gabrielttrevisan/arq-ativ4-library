@@ -1,6 +1,5 @@
 from uuid import UUID
 from pydantic import BaseModel, Field
-from decimal import Decimal
 
 class Book(BaseModel):
     uuid: UUID
