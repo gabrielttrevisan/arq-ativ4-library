@@ -15,8 +15,8 @@ def _create_initial_books() -> dict[UUID, Book]:
             uuid=uuid4(),
             title=title,
             author=author,
-            publishedAt=year,
-            isAvailable=random.choice([True, False]),
+            published_at=year,
+            is_available=random.choice([True, False]),
         )
         for title, author, year in _INITIAL_BOOKS_INFO
     ]
