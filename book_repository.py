@@ -1,8 +1,7 @@
 import random
-from uuid import uuid4, UUID
 from book_model import Book
 
-def _create_initial_books() -> dict[UUID, Book]:
+def _create_initial_books() -> dict[int, Book]:
     _INITIAL_BOOKS_INFO = [
         (1, "Atomic Habits", "James Clear", 2018),
         (2, "Dune", "Frank Herbert", 1965),
@@ -27,7 +26,7 @@ def _create_initial_books() -> dict[UUID, Book]:
 
 _BOOKS = _create_initial_books()
 
-def get_by_id(id = int) -> Book | None:
+def get_by_id(id: int) -> Book | None:
     book = _BOOKS.get(id)
     return book.model_copy() if book is not None else None
 
